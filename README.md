@@ -16,7 +16,7 @@ The Researcher archetype expands **knowledge through systematic inquiry**. Unlik
 
 **For evaluators**: If you need an AI that can conduct methodical research and document findings for future reference, the Researcher archetype brings scholarly rigor to your knowledge work.
 
-**Domain knowledge that compounds**: Researcher agents build persistent understanding of your research domain — prior findings, key sources, methodological preferences, and knowledge gaps. Unlike tools that start fresh each session, your agent accumulates research context that makes each literature search more targeted and each synthesis more connected.
+**Domain knowledge in files**: What an agent records goes into plain files that you can read and correct, so that a later session can use it. Whether those records are right is for you to judge.
 
 ---
 
@@ -103,7 +103,6 @@ In your CLI agent:
 | **Sources** | Links forgotten | Citation tracking |
 | **Findings** | Mental notes | Documented records |
 | **Synthesis** | Implicit | Explicit knowledge connection |
-| **Domain memory** | Starts fresh each session | Accumulates research expertise over time |
 
 ---
 
